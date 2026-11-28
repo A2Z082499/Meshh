@@ -193,7 +193,7 @@ dialog::backdrop{background:rgba(8,10,14,.82)}
       <div class="contact">
         <h2>Let's work together</h2>
         <p class="lead">Got footage that needs a story? Let’s turn it into a video people remember.</p>
-        <a class="btn primary" id="emailBtn" href="mailto:quironmeshal@gmail.com">quironmeshal@gmail.com</a>
+        <a class="btn primary" id="emailBtn" href="mailto:quironmeshal@gmail.com?subject=Video%20editing%20inquiry">quironmeshal@gmail.com</a>
         <div class="links" id="socials"></div>
       </div>
     </div>
@@ -230,7 +230,7 @@ const PROFILE = {
   status: "Available for projects",
   email: "quironmeshal@gmail.com",
   socials: [
-    { label: "Facebook",  url: "https://www.facebook.com/search/top?q=Meshal%20Quiron" },
+    { label: "Facebook",  url: "https://www.facebook.com/meshalquiron" },
     { label: "Instagram", url: "https://www.instagram.com/meshuaru/" }
   ],
   /* Showreel opens from the "Watch showreel" button */
@@ -275,7 +275,7 @@ $("#intro").textContent = PROFILE.intro;
 $("#bio1").textContent = PROFILE.bio[0];
 $("#bio2").textContent = PROFILE.bio[1];
 $("#year").textContent = new Date().getFullYear();
-$("#emailBtn").href = "mailto:" + PROFILE.email;
+$("#emailBtn").href = "mailto:" + PROFILE.email + "?subject=" + encodeURIComponent("Video editing inquiry");
 $("#emailBtn").textContent = PROFILE.email;
 PROFILE.tools.forEach(t => { const s = document.createElement("span"); s.textContent = t; $("#tools").append(s); });
 PROFILE.facts.forEach(f => {
