@@ -131,7 +131,7 @@ dialog::backdrop{background:rgba(8,10,14,.82)}
 <header>
   <div class="wrap">
     <nav aria-label="Main">
-      <a class="logo" href="#top"><img class="avatar" id="navAvatar" src="profile.png" alt=""><span id="logo">Mesh’al Quiron</span></a>
+      <a class="logo" href="#top"><img class="avatar" id="navAvatar" src="assets/profile.webp" alt=""><span id="logo">Mesh’al Quiron</span></a>
       <ul>
         <li><a href="#work">Work</a></li>
         <li><a href="#about">About</a></li>
@@ -153,7 +153,7 @@ dialog::backdrop{background:rgba(8,10,14,.82)}
         </div>
       </div>
       <figure class="portrait">
-        <img id="photo" src="profile.png" alt="Portrait of Mesh’al Quiron" width="894" height="1118" fetchpriority="high">
+        <img id="photo" src="assets/profile.webp" alt="Portrait of Mesh’al Quiron" width="894" height="1118" fetchpriority="high">
         <div class="badge"><i></i><span id="status">Available for projects</span></div>
       </figure>
     </div>
@@ -193,7 +193,7 @@ dialog::backdrop{background:rgba(8,10,14,.82)}
       <div class="contact">
         <h2>Let's work together</h2>
         <p class="lead">Have a project in mind? Send me the details and I'll reply within two days.</p>
-        <a class="btn primary" id="emailBtn" href="mailto:you@example.com">Email me</a>
+        <a class="btn primary" id="emailBtn" href="mailto:quironmeshal@gmail.com">quironmeshal@gmail.com</a>
         <div class="links" id="socials"></div>
       </div>
     </div>
@@ -226,13 +226,12 @@ const PROFILE = {
     { value: "30+", label: "Happy clients" },
     { value: "48h", label: "Typical first cut" }
   ],
-  photo: "profile.png",
+  photo: "assets/profile.webp",
   status: "Available for projects",
-  email: "you@example.com",
+  email: "quironmeshal@gmail.com",
   socials: [
-    { label: "YouTube",   url: "https://youtube.com/@yourchannel" },
-    { label: "Instagram", url: "https://instagram.com/yourhandle" },
-    { label: "LinkedIn",  url: "https://linkedin.com/in/yourname" }
+    { label: "Facebook",  url: "https://www.facebook.com/search/top?q=Meshal%20Quiron" },
+    { label: "Instagram", url: "https://www.instagram.com/meshuaru/" }
   ],
   /* Showreel opens from the "Watch showreel" button */
   reel: { title: "Showreel", type: "drive", id: "1gnQASIv12FF3_c3HxuhiaTnzB3gGz1Ev" }
@@ -272,6 +271,7 @@ $("#bio1").textContent = PROFILE.bio[0];
 $("#bio2").textContent = PROFILE.bio[1];
 $("#year").textContent = new Date().getFullYear();
 $("#emailBtn").href = "mailto:" + PROFILE.email;
+$("#emailBtn").textContent = PROFILE.email;
 PROFILE.tools.forEach(t => { const s = document.createElement("span"); s.textContent = t; $("#tools").append(s); });
 PROFILE.facts.forEach(f => {
   const d = document.createElement("div"); d.className = "fact";
